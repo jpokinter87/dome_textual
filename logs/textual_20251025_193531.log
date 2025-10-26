@@ -1,0 +1,21 @@
+=== MODE SIMULATION ===
+Plateforme: Linux/x86_64
+
+ℹ️ NOUVEAU: Vous pouvez entrer l'azimut réel de la monture
+  pour une synchronisation précise au démarrage
+
+[SIM] Mode simulation activé
+⚙️ Config: Seuil=0.10° | Intervalle=30s
+🤖 Mode automatique (azimut calculé)
+==================================================
+Suivi démarré sur M13
+Mode: SIM | Seuil=0.10° | Intervalle=30s
+Déport=40cm | Rayon=120cm
+==================================================
+[Check] Δ=0.07° < seuil 0.10° → pas de mouvement.
+[Move] [Dome] MoveTo 0.13° OK | Δ=0.13°
+[Move] [Dome] MoveTo 0.20° OK | Δ=0.20°
+[Move] [Dome] MoveTo 0.27° OK | Δ=0.27°
+[Move] [Dome] MoveTo 0.33° OK | Δ=0.33°
+[Move] [Dome] MoveTo 0.40° OK | Δ=0.40°
+⏹ Arrêt du suivi...

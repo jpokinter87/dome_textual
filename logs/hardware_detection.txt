@@ -1,0 +1,52 @@
+Rapport de détection matérielle
+Date: 2025-10-11 17:05:46
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         DÉTECTION MATÉRIELLE                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+PLATEFORME:
+  Système:      Linux
+  Architecture: x86_64
+  Détails:      Linux-6.14.0-33-generic-x86_64-with-glibc2.41
+
+RASPBERRY PI:
+  Détecté:      ✗ NON
+
+GPIO:
+  Disponible:   ✗ NON
+  Info:         Non testé
+
+MOTEUR COUPOLE:
+  Disponible:   ✗ NON
+  Erreur:       Non testé
+
+ENCODEUR MAGNÉTIQUE:
+  Disponible:   ✗ NON (mode position logicielle)
+  Erreur:       Erreur lecture encodeur: Module EncoderManager non disponible : Le module spidev est requis pour l'encodeur EMS22A. Installez-le avec: pip install spidev
+
+────────────────────────────────────────────────────────────────────────────────
+→ MODE SIMULATION ACTIVÉ
+  Raisons:
+    - Raspberry Pi non détecté
+    - GPIO/Moteur non disponible
+  Le système fonctionnera en mode développement (moteur et encodeur simulés).
+────────────────────────────────────────────────────────────────────────────────
+
+Détails complets (format JSON):
+{
+  "raspberry_pi": false,
+  "rpi_model": "null",
+  "gpio": false,
+  "gpio_error": "Non testé",
+  "encoder": false,
+  "encoder_error": "Erreur lecture encodeur: Module EncoderManager non disponible : Le module spidev est requis pour l'encodeur EMS22A. Installez-le avec: pip install spidev",
+  "encoder_position": "null",
+  "motor": false,
+  "motor_error": "Non testé",
+  "i2c_bus": false,
+  "i2c_devices": [],
+  "platform": "Linux-6.14.0-33-generic-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "system": "Linux"
+}

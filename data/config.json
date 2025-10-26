@@ -1,0 +1,11 @@
+{
+  "site": {
+    "latitude": 44.25,
+    "longitude": 5.37,
+    "tz_offset": 1,
+    "encoder_mode": "relative",
+    "simulation": false,
+    "deport_tube": 0.40,
+    "rayon_coupole": 1.20
+  }
+}

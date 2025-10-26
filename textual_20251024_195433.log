@@ -1,0 +1,32 @@
+=== MODE SIMULATION ===
+Plateforme: Linux/x86_64
+
+ℹ️ NOUVEAU: Vous pouvez entrer l'azimut réel de la monture
+  pour une synchronisation précise au démarrage
+
+[SIM] Mode simulation activé
+🤖 Mode automatique (azimut calculé)
+==================================================
+✓ Suivi démarré : M13
+  RA=250.42° DEC=36.46°
+  Azimut calculé: 288.3°
+  Azimut monture réel: 288.3°
+  Altitude: 36.3°
+  Correction parallaxe: -14.10°
+  Position encodeur: 0.0°
+  Offset encodeur: +85.8°
+  Offset azimut: +0.0°
+Mode: SIM | Seuil=0.50° | Intervalle=300s
+Déport=40cm | Rayon=120cm
+==================================================
+[19:59:40] CHECK
+  Az objet: 288.9°
+  Az télescope estimé: 288.9°
+  Altitude: 35.5°
+  Correction parallaxe: -14.20°
+  Position coupole actuelle: 274.2°
+  Position cible: 0.6°
+  Delta requis: +86.40°
+  Validation: ⚠️ Grand mouvement détecté: 86.4°
+  ✓ Correction appliquée: +86.40°
+⏹ Arrêt du suivi...

@@ -1,0 +1,22 @@
+=== MODE PRODUCTION ===
+RPi: Raspberry Pi 5 Model B Rev 1.0
+GPIO: ✓ | Encodeur: ✓
+
+ℹ️ NOUVEAU: Vous pouvez entrer l'azimut réel de la monture
+  pour une synchronisation précise au démarrage
+
+[PROD] Encodeur initialisé
+🤖 Mode automatique (azimut calculé)
+==================================================
+✓ Suivi démarré : ngc7160
+  RA=328.44° DEC=62.59°
+  Azimut calculé: 39.7°
+  Azimut monture réel: 39.7°
+  Altitude: 48.9°
+  Correction parallaxe: +7.74°
+  Position encodeur: 230.6°
+  Offset encodeur: -176.8°
+  Offset azimut: +0.0°
+Mode: PROD | Seuil=0.50° | Intervalle=300s
+Déport=40cm | Rayon=120cm
+==================================================

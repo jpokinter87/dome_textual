@@ -1,0 +1,113 @@
+=== MODE SIMULATION ===
+Plateforme: Linux/x86_64
+
+ℹ️ NOUVEAU: Vous pouvez entrer l'azimut réel de la monture
+  pour une synchronisation précise au démarrage
+
+[SIM] Mode simulation activé
+⚙️ Config: Seuil=0.10° | Intervalle=30s
+🤖 Mode automatique (azimut calculé)
+==================================================
+✓ Suivi démarré : M13
+  RA=250.42° DEC=36.46°
+  Azimut calculé: 289.3°
+  Azimut monture réel: 289.3°
+  Altitude: 35.0°
+  Correction parallaxe: -14.25°
+  Position encodeur: 0.0°
+  Offset encodeur: +84.9°
+  Offset azimut: +0.0°
+Mode: SIM | Seuil=0.10° | Intervalle=30s
+Déport=40cm | Rayon=120cm
+==================================================
+[19:58:59] CHECK
+  Az objet: 289.4°
+  Az télescope estimé: 289.4°
+  Altitude: 34.9°
+  Correction parallaxe: -14.26°
+  Position coupole actuelle: 0.0°
+  Position cible: 0.1°
+  Delta requis: +0.06°
+  Validation: ✅ Ajustement mineur: 0.06°
+  ○ OK (Δ=+0.06° < seuil 0.1°)
+[19:59:29] CHECK
+  Az objet: 289.4°
+  Az télescope estimé: 289.4°
+  Altitude: 34.9°
+  Correction parallaxe: -14.26°
+  Position coupole actuelle: 0.0°
+  Position cible: 0.1°
+  Delta requis: +0.12°
+  Validation: ✅ Ajustement mineur: 0.12°
+  ✓ Correction appliquée: +0.12°
+[19:59:59] CHECK
+  Az objet: 289.5°
+  Az télescope estimé: 289.5°
+  Altitude: 34.8°
+  Correction parallaxe: -14.27°
+  Position coupole actuelle: 0.0°
+  Position cible: 0.2°
+  Delta requis: +0.01°
+  Validation: ✅ Ajustement mineur: 0.01°
+  ○ OK (Δ=+0.01° < seuil 0.1°)
+[20:00:29] CHECK
+  Az objet: 289.6°
+  Az télescope estimé: 289.6°
+  Altitude: 34.7°
+  Correction parallaxe: -14.28°
+  Position coupole actuelle: 0.0°
+  Position cible: 0.2°
+  Delta requis: +0.07°
+  Validation: ✅ Ajustement mineur: 0.07°
+  ○ OK (Δ=+0.07° < seuil 0.1°)
+[20:00:59] CHECK
+  Az objet: 289.6°
+  Az télescope estimé: 289.6°
+  Altitude: 34.6°
+  Correction parallaxe: -14.29°
+  Position coupole actuelle: 0.0°
+  Position cible: 0.3°
+  Delta requis: +0.13°
+  Validation: ✅ Ajustement mineur: 0.13°
+  ✓ Correction appliquée: +0.13°
+[20:01:29] CHECK
+  Az objet: 289.7°
+  Az télescope estimé: 289.7°
+  Altitude: 34.5°
+  Correction parallaxe: -14.30°
+  Position coupole actuelle: 0.0°
+  Position cible: 0.3°
+  Delta requis: +0.02°
+  Validation: ✅ Ajustement mineur: 0.02°
+  ○ OK (Δ=+0.02° < seuil 0.1°)
+[20:01:59] CHECK
+  Az objet: 289.8°
+  Az télescope estimé: 289.8°
+  Altitude: 34.4°
+  Correction parallaxe: -14.31°
+  Position coupole actuelle: 0.0°
+  Position cible: 0.4°
+  Delta requis: +0.08°
+  Validation: ✅ Ajustement mineur: 0.08°
+  ○ OK (Δ=+0.08° < seuil 0.1°)
+[20:02:29] CHECK
+  Az objet: 289.8°
+  Az télescope estimé: 289.8°
+  Altitude: 34.4°
+  Correction parallaxe: -14.32°
+  Position coupole actuelle: 0.0°
+  Position cible: 0.5°
+  Delta requis: +0.14°
+  Validation: ✅ Ajustement mineur: 0.14°
+  ✓ Correction appliquée: +0.14°
+[20:02:59] CHECK
+  Az objet: 289.9°
+  Az télescope estimé: 289.9°
+  Altitude: 34.3°
+  Correction parallaxe: -14.32°
+  Position coupole actuelle: 0.0°
+  Position cible: 0.5°
+  Delta requis: +0.04°
+  Validation: ✅ Ajustement mineur: 0.04°
+  ○ OK (Δ=+0.04° < seuil 0.1°)
+⏹ Arrêt du suivi...

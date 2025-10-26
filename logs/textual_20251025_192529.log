@@ -1,0 +1,12 @@
+=== MODE SIMULATION ===
+Plateforme: Linux/x86_64
+
+ℹ️ NOUVEAU: Vous pouvez entrer l'azimut réel de la monture
+  pour une synchronisation précise au démarrage
+
+[SIM] Mode simulation activé
+⚙️ Config: Seuil=0.10° | Intervalle=30s
+🤖 Mode automatique (azimut calculé)
+✗ Erreur start(): 'AstronomicalCalculations' object has no attribute 'get_alt_az'
+⚠️ Aucun suivi en cours.
+⚠️ Aucun suivi en cours.

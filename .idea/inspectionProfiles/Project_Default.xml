@@ -1,0 +1,80 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="AiaStyle" enabled="false" level="TYPO" enabled_by_default="false" />
+    <inspection_tool class="GrazieInspection" enabled="false" level="GRAMMAR_ERROR" enabled_by_default="false" />
+    <inspection_tool class="LanguageDetectionInspection" enabled="false" level="WEAK WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="astropy" />
+          <option value="astroquery" />
+          <option value="astropy-iers-data" />
+          <option value="pyerfa" />
+          <option value="pyvo" />
+          <option value="numpy" />
+          <option value="scipy" />
+          <option value="pandas" />
+          <option value="python-dateutil" />
+          <option value="pytz" />
+          <option value="tzdata" />
+          <option value="requests" />
+          <option value="urllib3" />
+          <option value="certifi" />
+          <option value="idna" />
+          <option value="charset-normalizer" />
+          <option value="lgpio" />
+          <option value="configparser" />
+          <option value="pathlib" />
+          <option value="PyYAML" />
+          <option value="rich" />
+          <option value="Pygments" />
+          <option value="markdown-it-py" />
+          <option value="mdurl" />
+          <option value="cryptography" />
+          <option value="SecretStorage" />
+          <option value="keyring" />
+          <option value="pycparser" />
+          <option value="cffi" />
+          <option value="beautifulsoup4" />
+          <option value="html5lib" />
+          <option value="soupsieve" />
+          <option value="bleach" />
+          <option value="defusedxml" />
+          <option value="Jinja2" />
+          <option value="MarkupSafe" />
+          <option value="mistune" />
+          <option value="tinycss2" />
+          <option value="webencodings" />
+          <option value="jsonschema" />
+          <option value="jsonschema-specifications" />
+          <option value="referencing" />
+          <option value="rpds-py" />
+          <option value="fastjsonschema" />
+          <option value="attrs" />
+          <option value="packaging" />
+          <option value="platformdirs" />
+          <option value="typing_extensions" />
+          <option value="six" />
+          <option value="jeepney" />
+          <option value="jaraco.classes" />
+          <option value="jaraco.context" />
+          <option value="jaraco.functools" />
+          <option value="more-itertools" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="mediainfodll" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="SpellCheckingInspection" enabled="false" level="TYPO" enabled_by_default="false">
+      <option name="processCode" value="true" />
+      <option name="processLiterals" value="true" />
+      <option name="processComments" value="true" />
+    </inspection_tool>
+  </profile>
+</component>
